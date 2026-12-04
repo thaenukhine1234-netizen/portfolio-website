@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Personal documents are not intended for search indexing.
+Disallow: /assets/files/

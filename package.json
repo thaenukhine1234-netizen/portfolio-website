@@ -1,0 +1,18 @@
+{
+  "name": "dr-thae-nu-khine-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Dr. Thae Nu Khine — healthcare marketing, business intelligence and AI transformation.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "npm --prefix react-portfolio run dev",
+    "css": "tailwindcss -c tailwind.config.js -i src/input.css -o assets/css/styles.css --minify",
+    "css:watch": "tailwindcss -c tailwind.config.js -i src/input.css -o assets/css/styles.css --watch",
+    "serve": "python3 -m http.server 4173",
+    "assets": "python3 scripts/prepare-assets.py",
+    "qa": "python3 scripts/qa.py"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

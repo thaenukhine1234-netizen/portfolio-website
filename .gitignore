@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Node (only needed if you use the optional npm workflow)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Local tooling and test artefacts
+.chrome-qa-*/
+.chrome-overflow/
+__qa_*.html
+__overflow.html
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Optional local downloads of the Tailwind standalone binary
+tailwindcss
+tailwindcss-*
