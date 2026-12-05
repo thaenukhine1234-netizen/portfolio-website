@@ -67,7 +67,6 @@ save_webp(portrait, IMG / "portrait-900.webp", 900, 82)
 print("Gallery")
 gallery_sources = [
     ("Digital initiative launch for PAC and FP among GPs.jpeg", "digital-initiative-launch", "Launch of a digital initiative for post-abortion care and family planning among general practitioners", "work"),
-    ("stakeholder engagement.JPG", "stakeholder-engagement", "Stakeholder engagement", "work"),
     ("Africa workshop.JPG", "africa-workshop", "Regional workshop in Africa", "work"),
     ("Zambia Field Visit.JPG", "zambia-field-visit", "Field visit in Zambia", "work"),
     ("Zambia Field Visit2.JPG", "zambia-field-visit-2", "Community visit in Zambia", "work"),
@@ -81,6 +80,7 @@ gallery_sources = [
     ("ethnic.JPG", "ethnic", "Celebrating ethnic diversity", "life"),
     ("nature lover.JPG", "nature-lover", "A nature lover", "life"),
     ("art creator.jpg", "art-creator", "Art and creativity", "life"),
+    ("digital print.JPG", "digital-print", "Digital print", "life"),
     ("creative mindset.JPG", "creative-mindset", "A creative mindset", "life"),
     ("break the boundary.jpg", "break-the-boundary", "Breaking boundaries", "life"),
     ("transformative leadership.jpg", "transformative-leadership", "Transformative leadership", "life"),
@@ -90,6 +90,9 @@ for source, slug, caption, category in gallery_sources:
     image = open_rgb(PHOTOS / source)
     save_webp(image, GALLERY / f"{slug}.webp", 1400, 82)
     save_webp(image, GALLERY / f"{slug}-thumb.webp", 700, 76)
+
+print("Core values")
+save_webp(open_rgb(PHOTOS / "leadership.jpg"), IMG / "values-leadership.webp", 1400, 82)
 
 print("Campaign thumbnails")
 CAMPAIGNS = IMG / "campaigns"
@@ -148,6 +151,10 @@ def pdf_preview(source: Path, slug: str) -> None:
     document.close()
 
 
+def image_preview(source: Path, slug: str) -> None:
+    save_webp(open_rgb(source), PREVIEWS / f"{slug}.webp", 1100, 84)
+
+
 certificate_previews = {
     "Thae Nu Khine.pdf": "ai-for-msme",
     "DEI at MSI_Completion certificate.pdf": "dei-at-msi",
@@ -161,6 +168,8 @@ certificate_previews = {
 }
 for source, slug in certificate_previews.items():
     pdf_preview(CERTS / source, slug)
+
+image_preview(CERTS / "Thae Nu Khine.png", "mmdt-build-a-real-product-with-ai")
 
 meta_certificate = open_rgb(CERTS / "Meta certificate- foundation of marketing analytics.jpg")
 save_webp(meta_certificate, PREVIEWS / "marketing-analytics-foundation.webp", 1100, 84)

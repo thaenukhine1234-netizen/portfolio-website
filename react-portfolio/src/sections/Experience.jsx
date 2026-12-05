@@ -5,7 +5,7 @@ export default function Experience() {
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-16">
           <div className="lg:col-span-8">
             <div className="flex items-center gap-4">
-              <span className="eyebrow">03 — Experience</span>
+              <span className="eyebrow">04 — Experience</span>
               <span className="section-rule"></span>
             </div>
             <h2 className="display-lg reveal mt-6 max-w-3xl text-balance">

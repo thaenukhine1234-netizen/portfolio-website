@@ -53,7 +53,7 @@ export default function SiteFooter() {
             </p>
             <p className="mt-5 flex items-center gap-2 text-xs text-cream/70">
               <span className="h-1.5 w-1.5 rounded-full bg-gold"></span>
-              Yangon, Myanmar · Open to global work
+              Yangon, Myanmar · Open to opportunities for global consultation and collaboration
             </p>
           </div>
 

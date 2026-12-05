@@ -6,12 +6,6 @@
     "category": "work"
   },
   {
-    "src": "assets/images/gallery/stakeholder-engagement.webp",
-    "thumb": "assets/images/gallery/stakeholder-engagement-thumb.webp",
-    "caption": "Stakeholder engagement",
-    "category": "work"
-  },
-  {
     "src": "assets/images/gallery/africa-workshop.webp",
     "thumb": "assets/images/gallery/africa-workshop-thumb.webp",
     "caption": "Regional workshop in Africa",
@@ -87,6 +81,12 @@
     "src": "assets/images/gallery/art-creator.webp",
     "thumb": "assets/images/gallery/art-creator-thumb.webp",
     "caption": "Art and creativity",
+    "category": "life"
+  },
+  {
+    "src": "assets/images/gallery/digital-print.webp",
+    "thumb": "assets/images/gallery/digital-print-thumb.webp",
+    "caption": "Digital print",
     "category": "life"
   },
   {

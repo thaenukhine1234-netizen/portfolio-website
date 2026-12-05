@@ -4,36 +4,6 @@ import { Link, useLocation } from "react-router-dom";
 const EMAIL = "thaenukhine1234@gmail.com";
 const CV = "assets/files/Dr-Thae-Nu-Khine-CV.pdf";
 
-function ThemeToggle({ compact = false }) {
-  const [dark, setDark] = useState(() => {
-    const saved = window.localStorage.getItem("portfolio-theme");
-    return saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-  });
-
-  useEffect(() => {
-    document.documentElement.classList.toggle("dark", dark);
-    document.documentElement.style.colorScheme = dark ? "dark" : "light";
-    window.localStorage.setItem("portfolio-theme", dark ? "dark" : "light");
-  }, [dark]);
-
-  return (
-    <button
-      type="button"
-      className={compact ? "flex items-center gap-3 border-b border-cream/10 py-4 text-cream/85 transition hover:text-cream" : "theme-toggle grid h-11 w-11 place-items-center rounded-full border border-ink/15 text-ink transition hover:border-ink/35"}
-      aria-label={dark ? "Switch to light theme" : "Switch to dark theme"}
-      aria-pressed={dark}
-      onClick={() => setDark((value) => !value)}
-    >
-      {dark ? (
-        <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" strokeLinecap="round" /></svg>
-      ) : (
-        <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.7 15.4A8.5 8.5 0 0 1 8.6 3.3 8.5 8.5 0 1 0 20.7 15.4Z" /></svg>
-      )}
-      {compact && <span className="text-lg">{dark ? "Light theme" : "Dark theme"}</span>}
-    </button>
-  );
-}
-
 function SectionLink({ id, children, onClick, ...props }) {
   const { pathname } = useLocation();
 
@@ -220,7 +190,6 @@ export default function SiteHeader() {
           </nav>
 
           <div className="hidden items-center gap-2.5 lg:flex">
-            <ThemeToggle />
             <a
               href={CV}
               download
@@ -353,7 +322,6 @@ export default function SiteHeader() {
                 </SectionLink>
               )
             )}
-            <ThemeToggle compact />
           </nav>
 
           <div className="mt-auto pt-10">

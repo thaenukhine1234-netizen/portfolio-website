@@ -7,16 +7,6 @@ export const galleryItems = [
     "alt": "Launching digital care for general practitioners",
     "width": 700,
     "height": 467,
-    "extra": true
-  },
-  {
-    "full": "assets/images/gallery/stakeholder-engagement.webp",
-    "caption": "Stakeholder engagement",
-    "category": "Work",
-    "thumb": "assets/images/gallery/stakeholder-engagement-thumb.webp",
-    "alt": "Stakeholder engagement session",
-    "width": 700,
-    "height": 933,
     "extra": false
   },
   {
@@ -117,7 +107,7 @@ export const galleryItems = [
     "alt": "Traditional Burmese attire",
     "width": 700,
     "height": 1047,
-    "extra": true
+    "extra": false
   },
   {
     "full": "assets/images/gallery/ethnic.webp",
@@ -127,7 +117,7 @@ export const galleryItems = [
     "alt": "Celebrating ethnic diversity",
     "width": 700,
     "height": 525,
-    "extra": false
+    "extra": true
   },
   {
     "full": "assets/images/gallery/nature-lover.webp",
@@ -137,14 +127,24 @@ export const galleryItems = [
     "alt": "In nature",
     "width": 700,
     "height": 468,
-    "extra": false
+    "extra": true
   },
   {
     "full": "assets/images/gallery/art-creator.webp",
-    "caption": "Art & creativity",
+    "caption": "Creative art",
     "category": "Life",
     "thumb": "assets/images/gallery/art-creator-thumb.webp",
-    "alt": "Art and creativity",
+    "alt": "Creative art",
+    "width": 700,
+    "height": 467,
+    "extra": false
+  },
+  {
+    "full": "assets/images/gallery/digital-print.webp",
+    "caption": "Digital print",
+    "category": "Life",
+    "thumb": "assets/images/gallery/digital-print-thumb.webp",
+    "alt": "Digital print artwork",
     "width": 700,
     "height": 467,
     "extra": false

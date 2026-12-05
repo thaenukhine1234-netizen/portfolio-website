@@ -48,7 +48,7 @@ export default function About() {
     
             <blockquote className="reveal reveal-delay-2 mt-10 border-l-2 border-clay pl-6">
               <p className="font-display text-2xl font-light italic leading-snug text-forest sm:text-[1.7rem]">
-                &ldquo;I believe digital transformation is one of the solutions of the future: it can empower women with the information, services and products they need to make their own choices.&rdquo;
+                &ldquo;I am committed to building digital solutions that put choice in women&rsquo;s hands—expanding access to trusted information, quality products and the power to decide for themselves.&rdquo;
               </p>
             </blockquote>
     
@@ -59,7 +59,7 @@ export default function About() {
               </div>
               <div>
                 <dt className="text-[10px] font-semibold uppercase tracking-[0.18em] text-ink/65">Languages</dt>
-                <dd className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1.5 text-sm leading-relaxed text-ink/80"><span><span role="img" aria-label="Myanmar flag">🇲🇲</span> Burmese (native)</span><span><span role="img" aria-label="United Kingdom flag">🇬🇧</span> English (IELTS 7.0)</span><span><span role="img" aria-label="France flag">🇫🇷</span> French (B1)</span></dd>
+                <dd className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1.5 text-sm leading-relaxed text-ink/80"><span><span role="img" aria-label="Myanmar flag">🇲🇲</span> Burmese (native)</span><span><span role="img" aria-label="United Kingdom flag">🇬🇧</span> English (Advanced C1)</span><span><span role="img" aria-label="France flag">🇫🇷</span> French (B1)</span></dd>
               </div>
               <div>
                 <dt className="text-[10px] font-semibold uppercase tracking-[0.18em] text-ink/65">Education</dt>

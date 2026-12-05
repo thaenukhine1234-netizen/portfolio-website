@@ -5,7 +5,7 @@ export default function Recognition() {
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-16">
           <div className="lg:col-span-8">
             <div className="flex items-center gap-4">
-              <span className="eyebrow">06 — Recognition &amp; foundations</span>
+              <span className="eyebrow">07 — Recognition &amp; foundations</span>
               <span className="section-rule"></span>
             </div>
             <h2 className="display-lg reveal mt-6 max-w-3xl text-balance">
@@ -68,7 +68,7 @@ export default function Recognition() {
                 <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-ink/65">Languages</p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   <span className="chip !bg-white/50"><span role="img" aria-label="Myanmar flag">🇲🇲</span> Burmese · native</span>
-                  <span className="chip !bg-white/50"><span role="img" aria-label="United Kingdom flag">🇬🇧</span> English · IELTS 7.0</span>
+                  <span className="chip !bg-white/50"><span role="img" aria-label="United Kingdom flag">🇬🇧</span> English · Advanced C1</span>
                   <span className="chip !bg-white/50"><span role="img" aria-label="France flag">🇫🇷</span> French · B1</span>
                 </div>
               </div>

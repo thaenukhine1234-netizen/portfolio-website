@@ -247,10 +247,22 @@ export const credentials = [
     "issuer": "Myanmar Data Tech (MMDT)",
     "title": "Learn with MMDT: Build a Real Product with AI in 7 Weeks",
     "issued": "Completed 26 July 2026",
-    "image": null,
-    "previewExtra": "!border-b-0 !bg-forest",
-    "links": [],
-    "note": "Completed · certificate on request"
+    "image": {
+      "src": "assets/images/certificates/mmdt-build-a-real-product-with-ai.webp",
+      "width": 1100,
+      "height": 850,
+      "alt": "Certificate of completion for Learn with MMDT: Build a Real Product with AI in 7 Weeks",
+      "type": "certificate"
+    },
+    "previewExtra": "",
+    "links": [
+      {
+        "href": "assets/images/certificates/mmdt-build-a-real-product-with-ai.webp",
+        "label": "View certificate",
+        "external": false
+      }
+    ],
+    "note": ""
   },
   {
     "id": "ai-for-msme-advancement",

@@ -2,7 +2,7 @@
 
 **Client:** Dr. Thae Nu Khine
 **Project:** Personal portfolio for healthcare marketing, business intelligence and AI transformation work
-**Status:** Delivered — static site, ready to deploy
+**Status:** Delivered — static site and React build, ready to deploy
 **Last updated:** December 2026
 
 ---
@@ -16,6 +16,10 @@ A fast, accessible, editorial-quality portfolio that presents Dr. Thae Nu Khine 
 3. A human dimension — photography from clinics, communities and life beyond work.
 
 The result is a three-page static website (`index.html`, `certifications.html`, `404.html`) built with hand-authored HTML, vanilla JavaScript and compiled Tailwind CSS. It has **no runtime dependencies**, **no backend** and **no build requirement to view it**.
+
+### React build
+
+A second implementation lives in `react-portfolio/` and mirrors the same content and design with React 19, Vite 8, React Router 7 and Tailwind CSS. It adds component structure and data-driven credential/gallery grids while keeping the static site as the zero-build fallback. The React app is documented separately in `react-portfolio/README.md`; it needs a host-side SPA fallback for `/certifications` and deep links.
 
 ---
 
@@ -69,14 +73,15 @@ The result is a three-page static website (`index.html`, `certifications.html`, 
 | Hero | `#main` | Name, positioning, portrait, award/credential proof, key stats |
 | Keyword marquee | — | Fast signal of domains and capabilities |
 | 01 About | `#about` | Public Health foundation, career story, working style, focus areas |
-| 02 Expertise | `#expertise` | Six capability pillars |
-| 03 Experience | `#experience` | Six roles, 2015–present, with scope and achievements |
-| 04 Selected work | `#work` | Hey Ma Ma live AI product + six campaign case cards |
-| 05 Research & network | `#research` | Four studies and international learning/community experience |
-| 06 Recognition & foundations | `#recognition` | Five awards, two degrees, three languages |
-| 07 Credentials | `#credentials` | Eight featured badges + link to the full credential wall |
-| 08 Gallery | `#gallery` | 12 photographs, expandable to 18, with lightbox |
-| 09 Contact | `#contact` | Email, phone, location, GitHub, mailto form |
+| 02 Core values | `#values` | Creativity, integrity and empowerment, illustrated with personal photography |
+| 03 Expertise | `#expertise` | Six capability pillars |
+| 04 Experience | `#experience` | Six roles, 2015–present, with scope and achievements |
+| 05 Selected work | `#work` | Hey Ma Ma live AI product + six campaign case cards |
+| 06 Research & network | `#research` | Four studies and international learning/community experience |
+| 07 Recognition & foundations | `#recognition` | Five awards, two degrees, three languages |
+| 08 Credentials | `#credentials` | Eight featured badges + link to the full credential wall |
+| 09 Gallery | `#gallery` | 13 photographs, expandable to 18, with lightbox |
+| 10 Contact | `#contact` | Email, phone, location, GitHub, mailto form |
 | Footer | — | Navigation, contact links, CV, back to top |
 
 ### `certifications.html` — the evidence
@@ -200,7 +205,7 @@ Seventeen certificate PDFs are available for download. The MMDT certificate is s
 - **FR-8** Animated stat counters run once when they enter the viewport.
 - **FR-9** Gallery opens a native `<dialog>` lightbox with image, caption, category and counter.
 - **FR-10** Lightbox supports previous/next buttons, Left/Right arrow keys, Escape, backdrop click and close button.
-- **FR-11** Gallery starts with 12 photographs; "Show 6 more photographs" reveals the remaining six and hides itself.
+- **FR-11** Gallery starts with 13 photographs; "Show 5 more photographs" reveals the remaining five and hides itself.
 - **FR-12** Contact form validates required fields, then builds a `mailto:` link containing name, email, subject and message. A status message explains what happened.
 
 ### Credentials page
@@ -425,7 +430,7 @@ Deploy by uploading the site folder (excluding source folders and `scripts/` if 
 - [x] CV and certificate downloads resolve.
 - [x] Mobile menu opens, closes, traps focus and restores focus.
 - [x] Gallery lightbox opens, navigates with buttons and arrow keys, and closes.
-- [x] "Show 6 more" reveals all 18 photographs.
+- [x] "Show 5 more" reveals all 18 photographs.
 - [x] Contact form opens a prefilled email draft and does not post data.
 - [x] No horizontal overflow at desktop or mobile widths.
 - [x] No JavaScript console errors on load or interaction.

@@ -2,6 +2,17 @@
 
 A three-page personal portfolio for a Public Health professional, healthcare marketing and business-intelligence leader working at the intersection of care, data and AI.
 
+The repository contains **two builds of the same portfolio**:
+
+- the original **hand-authored static site** at the repository root — open `index.html`, no build step;
+- a **React + Vite version** in `react-portfolio/` — see `react-portfolio/README.md` for setup, routes and deployment.
+
+The static build is documented below. Both versions share the same content, imagery, palette and interactions.
+
+---
+
+## Static build
+
 Built with **hand-authored HTML**, **Tailwind CSS** and **vanilla JavaScript**. No framework, no runtime dependencies, no backend. The compiled CSS is committed, so the site can be opened directly or deployed to any static host.
 
 ---
@@ -10,7 +21,7 @@ Built with **hand-authored HTML**, **Tailwind CSS** and **vanilla JavaScript**. 
 
 | Page | What it does |
 | --- | --- |
-| `index.html` | The main narrative: hero, about, expertise, six-role experience timeline, Hey Ma Ma + campaign case studies, research, awards, featured credentials, gallery and contact |
+| `index.html` | The main narrative: hero, about, core values, expertise, six-role experience timeline, Hey Ma Ma + campaign case studies, research, awards, featured credentials, gallery and contact |
 | `certifications.html` | The full credential wall: 19 credentials, category filters, live search, verification links and downloadable PDFs |
 | `404.html` | A styled not-found page with routes back into the site |
 
@@ -54,14 +65,15 @@ All copy lives directly in the HTML. The main page is organised with clear secti
 
 ```html
 <!-- 01 · About -->
-<!-- 02 · Expertise -->
-<!-- 03 · Experience -->
-<!-- 04 · Selected work -->
-<!-- 05 · Research & global network -->
-<!-- 06 · Recognition & education -->
-<!-- 07 · Credentials -->
-<!-- 08 · Gallery -->
-<!-- 09 · Contact -->
+<!-- 02 · Core values -->
+<!-- 03 · Expertise -->
+<!-- 04 · Experience -->
+<!-- 05 · Selected work -->
+<!-- 06 · Research & global network -->
+<!-- 07 · Recognition & education -->
+<!-- 08 · Credentials -->
+<!-- 09 · Gallery -->
+<!-- 10 · Contact -->
 ```
 
 Edit the text in place. Preserve heading order, `alt` text and link attributes when changing content.
@@ -93,7 +105,7 @@ The gallery uses a repeating card pattern:
 </button>
 ```
 
-The first 12 photographs are visible. Cards with `gallery-extra` are hidden until “Show 6 more photographs” is clicked. The lightbox reads `data-full`, `data-caption` and `data-category`, and navigates through all 18 items in DOM order.
+The first 13 photographs are visible. Cards with `gallery-extra` are hidden until “Show 5 more photographs” is clicked. The lightbox reads `data-full`, `data-caption` and `data-category`, and navigates through all 18 items in DOM order.
 
 ### Contact form
 

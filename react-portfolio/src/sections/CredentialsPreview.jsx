@@ -7,7 +7,7 @@ export default function CredentialsPreview() {
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <div className="flex items-center gap-4">
-              <span className="eyebrow">07 — Credentials</span>
+              <span className="eyebrow">08 — Credentials</span>
               <span className="section-rule"></span>
             </div>
             <h2 className="display-lg reveal mt-6 text-balance">

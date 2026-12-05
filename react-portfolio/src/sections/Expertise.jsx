@@ -5,7 +5,7 @@ export default function Expertise() {
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-16">
           <div className="lg:col-span-7">
             <div className="flex items-center gap-4">
-              <span className="eyebrow">02 — What I do</span>
+              <span className="eyebrow">03 — What I do</span>
               <span className="section-rule"></span>
             </div>
             <h2 className="display-lg reveal mt-6 max-w-2xl text-balance">

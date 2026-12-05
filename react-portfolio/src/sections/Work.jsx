@@ -21,7 +21,7 @@ export default function Work() {
           <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-16">
             <div className="lg:col-span-8">
               <div className="flex items-center gap-4">
-                <span className="eyebrow text-gold [&::before]:bg-gold">04 — Selected work</span>
+                <span className="eyebrow text-gold [&::before]:bg-gold">05 — Selected work</span>
                 <span className="h-px flex-1 bg-cream/15"></span>
               </div>
               <h2 className="display-lg reveal mt-6 max-w-3xl text-balance">

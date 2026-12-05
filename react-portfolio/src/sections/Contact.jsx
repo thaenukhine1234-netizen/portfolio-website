@@ -90,14 +90,14 @@ export default function Contact() {
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-6">
             <div className="flex items-center gap-4">
-              <span className="eyebrow text-gold [&::before]:bg-gold">09 — Contact</span>
+              <span className="eyebrow text-gold [&::before]:bg-gold">10 — Contact</span>
               <span className="h-px w-16 bg-cream/20"></span>
             </div>
             <h2 className="display-lg reveal mt-6 max-w-xl text-balance">
               Let&rsquo;s build something that <span className="italic text-gold">matters.</span>
             </h2>
             <p className="reveal reveal-delay-1 mt-6 max-w-md text-[0.98rem] leading-relaxed text-cream/70">
-              Open to senior marketing, business intelligence and AI transformation roles, consulting engagements and collaborations in digital health. If the work is about making care more accessible, I&rsquo;d love to hear about it.
+              Open to opportunities for consultation, strategic partnerships and collaborative projects across healthcare marketing, business intelligence, AI transformation and digital health. If you are working to make care more accessible, I&rsquo;d love to hear from you.
             </p>
     
             <div className="reveal reveal-delay-2 mt-10 space-y-1">
@@ -141,6 +141,14 @@ export default function Contact() {
                 <span>
                   <span className="block text-[9px] font-semibold uppercase tracking-[0.18em] text-cream/70">GitHub</span>
                   <span className="mt-0.5 block text-sm text-cream/80 transition group-hover:text-cream">thaenukhine1234-netizen</span>
+                </span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/thae-nu-khine-b35926146" target="_blank" rel="noopener" className="group flex items-center gap-4 border-b border-cream/10 py-4">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-cream/15 bg-white/5 text-sm font-semibold text-gold">in</span>
+                <span>
+                  <span className="block text-[9px] font-semibold uppercase tracking-[0.18em] text-cream/70">LinkedIn</span>
+                  <span className="mt-0.5 block text-sm text-cream/80 transition group-hover:text-cream">thae-nu-khine-b35926146</span>
                 </span>
               </a>
             </div>
