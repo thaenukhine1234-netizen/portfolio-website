@@ -9,6 +9,7 @@ yarn-error.log*
 # Local tooling and test artefacts
 .chrome-qa-*/
 .chrome-react-qa/
+.qa-live/
 .chrome-overflow/
 __qa_*.html
 __overflow.html
