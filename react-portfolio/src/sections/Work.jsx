@@ -233,7 +233,7 @@ export default function Work() {
     
           <article className="reveal reveal-delay-2 group flex flex-col overflow-hidden rounded-3xl border border-ink/10 bg-paper shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft">
             <div className="relative aspect-[16/10] overflow-hidden bg-sand">
-              <CampaignPreview url="https://m.facebook.com/story.php?story_fbid=pfbid07GEwCrzxfBicaj8ZDLr9ptDMxRVJgc6gAfVgcBpM2e3nHuv8fvcvHWVXbm8kZWqdl&id=100064046381177" image="digital-initiative-pac-fp.webp" title="Digital Initiative for PAC and FP campaign post" />
+              <CampaignPreview url="https://fb.watch/LjUl0CMZFU/" image="digital-initiative-pac-fp.webp" title="Digital Initiative for PAC and FP campaign" />
               <span className="absolute left-4 top-4 rounded-full bg-cream/90 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.14em] text-forest backdrop-blur">Clinician engagement</span>
             </div>
             <div className="flex flex-1 flex-col p-6">
