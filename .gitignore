@@ -10,6 +10,7 @@ yarn-error.log*
 .chrome-qa-*/
 .chrome-react-qa/
 .qa-live/
+.qa-*/
 .chrome-overflow/
 __qa_*.html
 __overflow.html
