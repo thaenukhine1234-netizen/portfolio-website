@@ -2,16 +2,9 @@
 
 A three-page personal portfolio for a Public Health professional, healthcare marketing and business-intelligence leader working at the intersection of care, data and AI.
 
-The repository contains **two builds of the same portfolio**:
+The repository contains a single maintained build: a hand-authored static site at the repository root. Open `index.html` — there is no build step.
 
-- the original **hand-authored static site** at the repository root — open `index.html`, no build step;
-- a **React + Vite version** in `react-portfolio/` — see `react-portfolio/README.md` for setup, routes and deployment.
-
-The static build is documented below. Both versions share the same content, imagery, palette and interactions.
-
----
-
-## Static build
+> The earlier React + Vite experiment is archived under the Git tag `react-version`. It is not part of the published site and is not maintained.
 
 Built with **hand-authored HTML**, **Tailwind CSS** and **vanilla JavaScript**. No framework, no runtime dependencies, no backend. The compiled CSS is committed, so the site can be opened directly or deployed to any static host.
 

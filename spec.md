@@ -2,7 +2,7 @@
 
 **Client:** Dr. Thae Nu Khine
 **Project:** Personal portfolio for healthcare marketing, business intelligence and AI transformation work
-**Status:** Delivered — static site and React build, ready to deploy
+**Status:** Delivered — static site, ready to deploy
 **Last updated:** December 2026
 
 ---
@@ -16,10 +16,6 @@ A fast, accessible, editorial-quality portfolio that presents Dr. Thae Nu Khine 
 3. A human dimension — photography from clinics, communities and life beyond work.
 
 The result is a three-page static website (`index.html`, `certifications.html`, `404.html`) built with hand-authored HTML, vanilla JavaScript and compiled Tailwind CSS. It has **no runtime dependencies**, **no backend** and **no build requirement to view it**.
-
-### React build
-
-A second implementation lives in `react-portfolio/` and mirrors the same content and design with React 19, Vite 8, React Router 7 and Tailwind CSS. It adds component structure and data-driven credential/gallery grids while keeping the static site as the zero-build fallback. The React app is documented separately in `react-portfolio/README.md`; it needs a host-side SPA fallback for `/certifications` and deep links.
 
 ---
 

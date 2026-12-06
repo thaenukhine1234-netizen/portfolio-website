@@ -5,7 +5,7 @@
   "description": "Portfolio of Dr. Thae Nu Khine — healthcare marketing, business intelligence and AI transformation.",
   "license": "UNLICENSED",
   "scripts": {
-    "dev": "npm --prefix react-portfolio run dev",
+    "dev": "python3 -m http.server 4173",
     "css": "tailwindcss -c tailwind.config.js -i src/input.css -o assets/css/styles.css --minify",
     "css:watch": "tailwindcss -c tailwind.config.js -i src/input.css -o assets/css/styles.css --watch",
     "serve": "python3 -m http.server 4173",
