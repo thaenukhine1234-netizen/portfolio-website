@@ -118,7 +118,7 @@ export default function Experience() {
             </div>
             <div className="md:col-span-9">
               <h3 className="font-display text-2xl sm:text-[1.7rem]">Center Manager</h3>
-              <p className="mt-1 text-sm font-medium text-clay">MSI Reproductive Choices Myanmar · Yangon</p>
+              <p className="mt-1 text-sm font-medium text-clay">MSI Reproductive Choices Myanmar · Mandalay</p>
               <p className="mt-4 body-copy">
                 Ran a reproductive health centre end to end — clinical quality, finances, supply chain and people.
               </p>
